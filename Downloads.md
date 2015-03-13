@@ -1,4 +1,4 @@
-# Files
+# Downloads
 
 [gl2gx.7z](../blob/resources/files/gl2gx.7z?raw=1) gl2gx with functioning textures, lighting, vertex buffer arrays, and many other assorted fixes (2009 sources)
 
