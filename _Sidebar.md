@@ -1,1 +1,0 @@
-![gl2gx logo](../raw/resources/images/gl2gx.png)
