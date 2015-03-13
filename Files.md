@@ -1,6 +1,6 @@
 # Files
 
-[gl2gx.7z](../blob/resources/files/gl2gx.7z?raw=1) gl2gx with functioning textures, lighting, vertex buffer arrays, and many other assorted fixes
+[gl2gx.7z](../blob/resources/files/gl2gx.7z?raw=1) gl2gx with functioning textures, lighting, vertex buffer arrays, and many other assorted fixes (2009 sources)
 
 [gl2gx-src-20080713.tar.bz2](../blob/resources/files/gl2gx-src-20080713.tar.bz2?raw=1) gl2gx alpha 1.4 source
 
